@@ -1,0 +1,151 @@
+{
+  "reference": "NM_000518.5",
+  "protein": "NP_000509.1",
+  "coding_bases": 444,
+  "protein_residues": 147,
+  "total_substitutions": 1332,
+  "consequences": {
+    "missense": 957,
+    "start_lost": 9,
+    "stop_gained": 34,
+    "stop_lost": 7,
+    "stop_retained": 2,
+    "synonymous": 323
+  },
+  "clinvar_checks_passed": 12,
+  "biopython": "1.86",
+  "examples": [
+    {
+      "clinvar_id": "15333",
+      "source": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15333/",
+      "classification": "Pathogenic",
+      "coding_change": "c.20A>T",
+      "codon": "GAG",
+      "alternate_codon": "GTG",
+      "protein_change": "E7V",
+      "consequence": "missense",
+      "blosum62": -2
+    },
+    {
+      "clinvar_id": "15126",
+      "source": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15126/",
+      "classification": "Pathogenic/Likely pathogenic",
+      "coding_change": "c.19G>A",
+      "codon": "GAG",
+      "alternate_codon": "AAG",
+      "protein_change": "E7K",
+      "consequence": "missense",
+      "blosum62": 1
+    },
+    {
+      "clinvar_id": "15201",
+      "source": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15201/",
+      "classification": "Conflicting classifications of pathogenicity",
+      "coding_change": "c.380T>A",
+      "codon": "GTG",
+      "alternate_codon": "GAG",
+      "protein_change": "V127E",
+      "consequence": "missense",
+      "blosum62": -2
+    },
+    {
+      "clinvar_id": "15368",
+      "source": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15368/",
+      "classification": "Uncertain significance",
+      "coding_change": "c.93G>T",
+      "codon": "AGG",
+      "alternate_codon": "AGT",
+      "protein_change": "R31S",
+      "consequence": "missense",
+      "blosum62": -1
+    },
+    {
+      "clinvar_id": "4069116",
+      "source": "https://www.ncbi.nlm.nih.gov/clinvar/variation/4069116/",
+      "classification": "Uncertain significance",
+      "coding_change": "c.396G>T",
+      "codon": "CAG",
+      "alternate_codon": "CAT",
+      "protein_change": "Q132H",
+      "consequence": "missense",
+      "blosum62": 0
+    },
+    {
+      "clinvar_id": "15261",
+      "source": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15261/",
+      "classification": "Uncertain significance",
+      "coding_change": "c.8A>C",
+      "codon": "CAT",
+      "alternate_codon": "CCT",
+      "protein_change": "H3P",
+      "consequence": "missense",
+      "blosum62": -2
+    },
+    {
+      "clinvar_id": "15566",
+      "source": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15566/",
+      "classification": "Uncertain significance",
+      "coding_change": "c.100G>A",
+      "codon": "GTG",
+      "alternate_codon": "ATG",
+      "protein_change": "V34M",
+      "consequence": "missense",
+      "blosum62": 1
+    },
+    {
+      "clinvar_id": "495980",
+      "source": "https://www.ncbi.nlm.nih.gov/clinvar/variation/495980/",
+      "classification": "Uncertain significance",
+      "coding_change": "c.151A>T",
+      "codon": "ACT",
+      "alternate_codon": "TCT",
+      "protein_change": "T51S",
+      "consequence": "missense",
+      "blosum62": 1
+    },
+    {
+      "clinvar_id": "15267",
+      "source": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15267/",
+      "classification": "Uncertain significance",
+      "coding_change": "c.134C>G",
+      "codon": "TCC",
+      "alternate_codon": "TGC",
+      "protein_change": "S45C",
+      "consequence": "missense",
+      "blosum62": -1
+    },
+    {
+      "clinvar_id": "15353",
+      "source": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15353/",
+      "classification": "Uncertain significance",
+      "coding_change": "c.22G>A",
+      "codon": "GAG",
+      "alternate_codon": "AAG",
+      "protein_change": "E8K",
+      "consequence": "missense",
+      "blosum62": 1
+    },
+    {
+      "clinvar_id": "15323",
+      "source": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15323/",
+      "classification": "Conflicting classifications of pathogenicity",
+      "coding_change": "c.5T>C",
+      "codon": "GTG",
+      "alternate_codon": "GCG",
+      "protein_change": "V2A",
+      "consequence": "missense",
+      "blosum62": 0
+    },
+    {
+      "clinvar_id": "15278",
+      "source": "https://www.ncbi.nlm.nih.gov/clinvar/variation/15278/",
+      "classification": "Conflicting classifications of pathogenicity",
+      "coding_change": "c.286A>G",
+      "codon": "AAG",
+      "alternate_codon": "GAG",
+      "protein_change": "K96E",
+      "consequence": "missense",
+      "blosum62": 1
+    }
+  ]
+}
