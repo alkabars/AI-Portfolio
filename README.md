@@ -27,4 +27,6 @@ New investigations will be added when they have a defined question, documented d
 ## Profiles
 
 - [GitHub](https://github.com/alkabars)
-
+- [ORCID: 0009-0005-4883-1609](https://orcid.org/0009-0005-4883-1609)
+- [Hugging Face](https://huggingface.co/alkabars)
+- [HBB Variant Explorer](https://huggingface.co/spaces/alkabars/HBB-Variant-Explorer) (user-deployed educational demonstration; live verification pending)
