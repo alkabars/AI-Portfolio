@@ -1,0 +1,101 @@
+{
+  "dataset": {
+    "samples": 569,
+    "features": 30,
+    "malignant": 212,
+    "benign": 357
+  },
+  "seed": 42,
+  "sklearn": "1.8.0",
+  "complete": {
+    "majority": {
+      "auroc": 0.4955,
+      "balanced_accuracy": 0.5,
+      "sensitivity": 0,
+      "specificity": 1,
+      "brier": 0.2338,
+      "confusion_matrix": [
+        [
+          357,
+          0
+        ],
+        [
+          212,
+          0
+        ]
+      ]
+    },
+    "logistic": {
+      "auroc": 0.9947,
+      "balanced_accuracy": 0.9675,
+      "sensitivity": 0.9434,
+      "specificity": 0.9916,
+      "brier": 0.02,
+      "confusion_matrix": [
+        [
+          354,
+          3
+        ],
+        [
+          12,
+          200
+        ]
+      ]
+    },
+    "random_forest": {
+      "auroc": 0.9871,
+      "balanced_accuracy": 0.9502,
+      "sensitivity": 0.934,
+      "specificity": 0.9664,
+      "brier": 0.0343,
+      "confusion_matrix": [
+        [
+          345,
+          12
+        ],
+        [
+          14,
+          198
+        ]
+      ]
+    }
+  },
+  "missingness": {
+    "0.1": {
+      "logistic": {
+        "mean_auroc": 0.993,
+        "min_auroc": 0.9923,
+        "max_auroc": 0.9939
+      },
+      "random_forest": {
+        "mean_auroc": 0.9869,
+        "min_auroc": 0.9852,
+        "max_auroc": 0.9885
+      }
+    },
+    "0.3": {
+      "logistic": {
+        "mean_auroc": 0.9883,
+        "min_auroc": 0.9854,
+        "max_auroc": 0.991
+      },
+      "random_forest": {
+        "mean_auroc": 0.9832,
+        "min_auroc": 0.9796,
+        "max_auroc": 0.985
+      }
+    },
+    "0.5": {
+      "logistic": {
+        "mean_auroc": 0.9777,
+        "min_auroc": 0.9747,
+        "max_auroc": 0.9822
+      },
+      "random_forest": {
+        "mean_auroc": 0.9729,
+        "min_auroc": 0.9675,
+        "max_auroc": 0.9775
+      }
+    }
+  }
+}
