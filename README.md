@@ -10,6 +10,7 @@ This portfolio is an evolving index of technical work and independent learning. 
 | --- | --- |
 | [Recipe Recommender](https://github.com/alkabars/recipe-recommender) | Undergraduate Flask and REST API project, revisited in December 2026 with security improvements, an offline demonstration and automated regression tests. [Test workflow](https://github.com/alkabars/recipe-recommender/actions) |
 | [Biomedical ML: missing-measurement robustness](biomedical-ml/) | Executed educational benchmark on 569 breast cytology samples; five-fold evaluation, two models, missing-data stress tests, reproducible results. AI-assisted scaffold; independent review pending. |
+| [Genomic variants: HBB coding consequences](genomic-variants/) | Executed enumeration of 1,332 possible SNVs; 12 selected ClinVar protein annotations reproduced. AI-assisted learning scaffold. |
 
 ## Research interests
 
