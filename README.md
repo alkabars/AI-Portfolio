@@ -1,4 +1,4 @@
-# Sarah Alkabar | Computing & Research Portfolio
+# Sarah | Computing & Research Portfolio
 
 Computer Science graduate, University of Roehampton (2024), with interests in artificial intelligence, data analysis, computational biology and human-centred technology.
 
@@ -25,4 +25,3 @@ New investigations will be added when they have a defined question, documented d
 
 - [GitHub](https://github.com/alkabars)
 
-This index was prepared with AI assistance in December 2026. It does not certify research credentials or independent expertise.
