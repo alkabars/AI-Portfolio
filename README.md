@@ -12,6 +12,10 @@ This portfolio is an evolving index of technical work and independent learning. 
 | [Biomedical ML: missing-measurement robustness](biomedical-ml/) | Executed educational benchmark on 569 breast cytology samples; five-fold evaluation, two models, missing-data stress tests, reproducible results. AI-assisted scaffold; independent review pending. |
 | [Genomic variants: HBB coding consequences](genomic-variants/) | Executed enumeration of 1,332 possible SNVs; 12 selected ClinVar protein annotations reproduced. AI-assisted learning scaffold. |
 | [Transcriptomics: paired airway RNA-seq](transcriptomics/) | Full 64,102-row count matrix, donor-matched expression effects and normalization sensitivity; 1,011 descriptive candidates. AI-assisted scaffold. |
+| [Confounding Lab](docs/evidence-lab/index.html) | Interactive Simpson’s paradox and direct standardization using 2,000 synthetic cases. AI-assisted educational tool. |
+| [Base-Rate Lab](docs/base-rate-lab/index.html) | Interactive confusion matrix and predictive values using 10,000 synthetic cases. AI-assisted educational tool. |
+
+[Learning lab methods and reproducible calculation tests](evidence-labs/).
 
 ## Research interests
 
