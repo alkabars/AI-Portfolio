@@ -5,7 +5,7 @@ This index distinguishes repository source, prepared application packages, hoste
 ## Academic identity and profiles
 
 - [GitHub portfolio](https://github.com/alkabars/AI-Portfolio) — repository source verified.
-- [Academic website](https://alkabars.github.io/AI-Portfolio/) — source exists under docs; public deployment not verified.
+- [Academic website](https://alkabars.github.io/AI-Portfolio/) — source exists under docs; [Pages deployment succeeded](https://github.com/alkabars/AI-Portfolio/actions/runs/49394919008) on 15 December 2026 UAE time; visitor-side functionality remains unverified.
 - [ORCID](https://orcid.org/0009-0005-4883-1609) — registered identifier; live profile contents not verified.
 - [Hugging Face](https://huggingface.co/alkabars) — profile link; live access not verified.
 - [LinkedIn](https://www.linkedin.com/in/sarah-alkabar-27bb061a3/) — profile link; current content not verified.
