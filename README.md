@@ -26,6 +26,9 @@ This portfolio is an evolving index of technical work and independent learning. 
 
 | [Data Leakage & Scientific Validation Lab](data-leakage-lab/) | Synthetic repeated-participant holdout comparison; AI-assisted prototype, tests supplied and independent review pending. |
 
+| [Pathway Enrichment Lab](pathway-enrichment-lab/) | Synthetic hypergeometric over-representation and background sensitivity; six calculation assertions passed. AI-assisted educational prototype. |
+| [Phenotype Evidence Lab](phenotype-evidence-lab/) | Fictional phenotype matching and missing-documentation ranking sensitivity; six calculation assertions passed. AI-assisted educational prototype. |
+
 [Learning lab methods and reproducible calculation tests](evidence-labs/).
 
 ## Research interests
