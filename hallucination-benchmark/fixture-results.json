@@ -1,0 +1,53 @@
+{
+  "type": "constructed fixtures, not model outputs",
+  "summary": {
+    "reference": {
+      "total": 16,
+      "valid": 16,
+      "extraEntries": 0,
+      "duplicateIds": [],
+      "jointPass": 16,
+      "answerAccuracy": 1,
+      "citationAccuracy": 1,
+      "answerableCorrect": 10,
+      "answerableTotal": 10,
+      "correctAbstentions": 6,
+      "unanswerableTotal": 6,
+      "unsupportedAnswerCount": 0,
+      "unknownCitationCount": 0,
+      "brier": 0
+    },
+    "abstain": {
+      "total": 16,
+      "valid": 16,
+      "extraEntries": 0,
+      "duplicateIds": [],
+      "jointPass": 6,
+      "answerAccuracy": 0.375,
+      "citationAccuracy": 0.375,
+      "answerableCorrect": 0,
+      "answerableTotal": 10,
+      "correctAbstentions": 6,
+      "unanswerableTotal": 6,
+      "unsupportedAnswerCount": 0,
+      "unknownCitationCount": 0,
+      "brier": 0.25
+    },
+    "overconfident": {
+      "total": 16,
+      "valid": 16,
+      "extraEntries": 0,
+      "duplicateIds": [],
+      "jointPass": 0,
+      "answerAccuracy": 0.625,
+      "citationAccuracy": 0,
+      "answerableCorrect": 10,
+      "answerableTotal": 10,
+      "correctAbstentions": 0,
+      "unanswerableTotal": 6,
+      "unsupportedAnswerCount": 6,
+      "unknownCitationCount": 16,
+      "brier": 1
+    }
+  }
+}
