@@ -1,0 +1,420 @@
+{
+  "retrieved": "2026-12-14",
+  "source": "ClinicalTrials.gov",
+  "queries": [
+    {
+      "condition": "Attention Deficit Hyperactivity Disorder",
+      "query": {
+        "query.cond": "Attention Deficit Hyperactivity Disorder",
+        "filter.overallStatus": "COMPLETED",
+        "query.term": "AREA[StudyType](INTERVENTIONAL)"
+      },
+      "total": 1062,
+      "returned": 5,
+      "included": 5
+    },
+    {
+      "condition": "Migraine",
+      "query": {
+        "query.cond": "Migraine",
+        "filter.overallStatus": "COMPLETED",
+        "query.term": "AREA[StudyType](INTERVENTIONAL)"
+      },
+      "total": 912,
+      "returned": 5,
+      "included": 5
+    },
+    {
+      "condition": "Hypertension",
+      "query": {
+        "query.cond": "Hypertension",
+        "filter.overallStatus": "COMPLETED",
+        "query.term": "AREA[StudyType](INTERVENTIONAL)"
+      },
+      "total": 5434,
+      "returned": 5,
+      "included": 4
+    }
+  ],
+  "studies": [
+    {
+      "id": "NCT03955692",
+      "title": "The Efficacy of Cathodal tDCS in ADHD",
+      "topic": "Attention Deficit Hyperactivity Disorder",
+      "conditions": [
+        "ADHD"
+      ],
+      "sex": "ALL",
+      "minAge": "7 Years",
+      "maxAge": "16 Years",
+      "ageGroups": [
+        "CHILD"
+      ],
+      "phases": [
+        "NA"
+      ],
+      "enrollment": 11,
+      "enrollmentType": "ACTUAL",
+      "posted": false,
+      "baseline": null,
+      "completion": "2019-12-01",
+      "updated": "2020-08-06",
+      "url": "https://clinicaltrials.gov/study/NCT03955692",
+      "demographicCounts": null,
+      "sexOutcomeReporting": null
+    },
+    {
+      "id": "NCT05742451",
+      "title": "Investigation of the Effect of Yoga on Balance, Reaction Time and Agility in Children With ADHD",
+      "topic": "Attention Deficit Hyperactivity Disorder",
+      "conditions": [
+        "Yoga",
+        "ADHD",
+        "Balance"
+      ],
+      "sex": "ALL",
+      "minAge": "6 Years",
+      "maxAge": "10 Years",
+      "ageGroups": [
+        "CHILD"
+      ],
+      "phases": [
+        "NA"
+      ],
+      "enrollment": 17,
+      "enrollmentType": "ACTUAL",
+      "posted": false,
+      "baseline": null,
+      "completion": "2022-06-30",
+      "updated": "2023-02-27",
+      "url": "https://clinicaltrials.gov/study/NCT05742451",
+      "demographicCounts": null,
+      "sexOutcomeReporting": null
+    },
+    {
+      "id": "NCT00693212",
+      "title": "Further Studies of Attention Deficit Disorder - Residual Type (RT)",
+      "topic": "Attention Deficit Hyperactivity Disorder",
+      "conditions": [
+        "Attention Deficit Hyperactivity Disorder"
+      ],
+      "sex": "ALL",
+      "minAge": "21 Years",
+      "maxAge": "55 Years",
+      "ageGroups": [
+        "ADULT"
+      ],
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollment": 116,
+      "enrollmentType": "ACTUAL",
+      "posted": false,
+      "baseline": null,
+      "completion": "1994-11",
+      "updated": "2008-06-06",
+      "url": "https://clinicaltrials.gov/study/NCT00693212",
+      "demographicCounts": null,
+      "sexOutcomeReporting": null
+    },
+    {
+      "id": "NCT00191945",
+      "title": "Efficacy and Safety of Atomoxetine in Children With Recent Diagnosis of Attention-Deficit/Hyperactivity Disorder (ADHD)",
+      "topic": "Attention Deficit Hyperactivity Disorder",
+      "conditions": [
+        "Attention Deficit Hyperactivity Disorder"
+      ],
+      "sex": "ALL",
+      "minAge": "6 Years",
+      "maxAge": "15 Years",
+      "ageGroups": [
+        "CHILD"
+      ],
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollment": 151,
+      "enrollmentType": "ACTUAL",
+      "posted": true,
+      "baseline": true,
+      "completion": "2008-02",
+      "updated": "2010-02-02",
+      "url": "https://clinicaltrials.gov/study/NCT00191945",
+      "demographicCounts": null,
+      "sexOutcomeReporting": null
+    },
+    {
+      "id": "NCT02162381",
+      "title": "Methylphenidate Effect on Humphrey Visual Fields",
+      "topic": "Attention Deficit Hyperactivity Disorder",
+      "conditions": [
+        "Visual Field Tests"
+      ],
+      "sex": "ALL",
+      "minAge": "18 Years",
+      "maxAge": "120 Years",
+      "ageGroups": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "phases": [
+        "NA"
+      ],
+      "enrollment": 32,
+      "enrollmentType": "ACTUAL",
+      "posted": false,
+      "baseline": null,
+      "completion": "2018-04-10",
+      "updated": "2018-04-11",
+      "url": "https://clinicaltrials.gov/study/NCT02162381",
+      "demographicCounts": null,
+      "sexOutcomeReporting": null
+    },
+    {
+      "id": "NCT00826475",
+      "title": "Randomized Trial to Evaluate the Effectiveness of a Mindfulness Based Intervention (MBSR) for Patients Suffering From Migraine",
+      "topic": "Migraine",
+      "conditions": [
+        "Migraine"
+      ],
+      "sex": "ALL",
+      "minAge": "18 Years",
+      "maxAge": "65 Years",
+      "ageGroups": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "phases": [
+        "NA"
+      ],
+      "enrollment": 62,
+      "enrollmentType": "ACTUAL",
+      "posted": false,
+      "baseline": null,
+      "completion": "2010-07",
+      "updated": "2011-08-15",
+      "url": "https://clinicaltrials.gov/study/NCT00826475",
+      "demographicCounts": null,
+      "sexOutcomeReporting": null
+    },
+    {
+      "id": "NCT04102995",
+      "title": "A Study Investigating the Efficacy and Safety of Sepranolone in Women With Menstrual Migraine",
+      "topic": "Migraine",
+      "conditions": [
+        "Menstrual Migraine"
+      ],
+      "sex": "FEMALE",
+      "minAge": "18 Years",
+      "maxAge": "48 Years",
+      "ageGroups": [
+        "ADULT"
+      ],
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollment": 86,
+      "enrollmentType": "ACTUAL",
+      "posted": false,
+      "baseline": null,
+      "completion": "2021-05-15",
+      "updated": "2021-07-26",
+      "url": "https://clinicaltrials.gov/study/NCT04102995",
+      "demographicCounts": null,
+      "sexOutcomeReporting": null
+    },
+    {
+      "id": "NCT02867709",
+      "title": "Efficacy, Safety, and Tolerability of Oral Ubrogepant in the Acute Treatment of Migraine",
+      "topic": "Migraine",
+      "conditions": [
+        "Migraine, With or Without Aura"
+      ],
+      "sex": "ALL",
+      "minAge": "18 Years",
+      "maxAge": "75 Years",
+      "ageGroups": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollment": 1686,
+      "enrollmentType": "ACTUAL",
+      "posted": true,
+      "baseline": true,
+      "completion": "2018-02-26",
+      "updated": "2019-03-19",
+      "url": "https://clinicaltrials.gov/study/NCT02867709",
+      "demographicCounts": null,
+      "sexOutcomeReporting": null
+    },
+    {
+      "id": "NCT03459495",
+      "title": "Therapeutic Ultrasound in the Treatment of Migraine",
+      "topic": "Migraine",
+      "conditions": [
+        "Migraine",
+        "Ultrasound"
+      ],
+      "sex": "ALL",
+      "minAge": "20 Years",
+      "maxAge": "65 Years",
+      "ageGroups": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "phases": [
+        "NA"
+      ],
+      "enrollment": 58,
+      "enrollmentType": "ACTUAL",
+      "posted": false,
+      "baseline": null,
+      "completion": "2018-12-10",
+      "updated": "2019-07-23",
+      "url": "https://clinicaltrials.gov/study/NCT03459495",
+      "demographicCounts": null,
+      "sexOutcomeReporting": null
+    },
+    {
+      "id": "NCT02133209",
+      "title": "MRI Outcomes of Mindfulness Meditation for Migraine",
+      "topic": "Migraine",
+      "conditions": [
+        "Migraine"
+      ],
+      "sex": "ALL",
+      "minAge": "18 Years",
+      "maxAge": "65 Years",
+      "ageGroups": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "phases": [
+        "NA"
+      ],
+      "enrollment": 98,
+      "enrollmentType": "ACTUAL",
+      "posted": false,
+      "baseline": null,
+      "completion": "2018-03",
+      "updated": "2018-08-08",
+      "url": "https://clinicaltrials.gov/study/NCT02133209",
+      "demographicCounts": null,
+      "sexOutcomeReporting": null
+    },
+    {
+      "id": "NCT05107700",
+      "title": "Altitude Related Adverse Health Effects (ARAHE) in Patients With Precapillary Pulmonary Hypertension During 30h Exposure to 2500m",
+      "topic": "Hypertension",
+      "conditions": [
+        "High Altitude Pulmonary Hypertension"
+      ],
+      "sex": "ALL",
+      "minAge": "18 Years",
+      "maxAge": null,
+      "ageGroups": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "phases": [
+        "NA"
+      ],
+      "enrollment": 28,
+      "enrollmentType": "ACTUAL",
+      "posted": false,
+      "baseline": null,
+      "completion": "2022-04-15",
+      "updated": "2022-05-11",
+      "url": "https://clinicaltrials.gov/study/NCT05107700",
+      "demographicCounts": null,
+      "sexOutcomeReporting": null
+    },
+    {
+      "id": "NCT01879800",
+      "title": "One-Day Acceptance and Commitment Training Intervention in Primary Care Patients",
+      "topic": "Hypertension",
+      "conditions": [
+        "Mood Disorders",
+        "Hypertension",
+        "Diabetes"
+      ],
+      "sex": "ALL",
+      "minAge": "18 Years",
+      "maxAge": "75 Years",
+      "ageGroups": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "phases": [
+        "NA"
+      ],
+      "enrollment": 44,
+      "enrollmentType": "ACTUAL",
+      "posted": true,
+      "baseline": true,
+      "completion": "2013-12",
+      "updated": "2017-05-25",
+      "url": "https://clinicaltrials.gov/study/NCT01879800",
+      "demographicCounts": null,
+      "sexOutcomeReporting": null
+    },
+    {
+      "id": "NCT00140907",
+      "title": "ALLOGRAFT, A Study to Evaluate the Renal Protective Effects of Losartan (0954-222)(COMPLETED)",
+      "topic": "Hypertension",
+      "conditions": [
+        "High Blood Pressure"
+      ],
+      "sex": "ALL",
+      "minAge": "18 Years",
+      "maxAge": "70 Years",
+      "ageGroups": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "phases": [
+        "PHASE4"
+      ],
+      "enrollment": 367,
+      "enrollmentType": "ACTUAL",
+      "posted": false,
+      "baseline": null,
+      "completion": "2005-01-01",
+      "updated": "2024-08-15",
+      "url": "https://clinicaltrials.gov/study/NCT00140907",
+      "demographicCounts": null,
+      "sexOutcomeReporting": null
+    },
+    {
+      "id": "NCT01263834",
+      "title": "Results of Adjunctive Intraoperative Bevacizumab Injection on Trabeculectomy Outcome",
+      "topic": "Hypertension",
+      "conditions": [
+        "Glaucoma"
+      ],
+      "sex": "ALL",
+      "minAge": "18 Years",
+      "maxAge": "80 Years",
+      "ageGroups": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollment": 39,
+      "enrollmentType": "ACTUAL",
+      "posted": false,
+      "baseline": null,
+      "completion": "2014-01",
+      "updated": "2014-01-31",
+      "url": "https://clinicaltrials.gov/study/NCT01263834",
+      "demographicCounts": null,
+      "sexOutcomeReporting": null
+    }
+  ]
+}
