@@ -15,6 +15,7 @@ This portfolio is an evolving index of technical work and independent learning. 
 | [Confounding Lab](docs/evidence-lab/index.html) | Interactive Simpson’s paradox and direct standardization using 2,000 synthetic cases. AI-assisted educational tool. |
 | [Base-Rate Lab](docs/base-rate-lab/index.html) | Interactive confusion matrix and predictive values using 10,000 synthetic cases. AI-assisted educational tool. |
 | [AI Bias & Fairness Auditor](fairness-auditor/) | Interactive synthetic group-level classification evaluation, parity and error-rate gaps; 81 matrix combinations tested. AI-assisted educational tool. |
+| [Research Evidence Explorer](research-evidence-explorer/) | Search and comparison of 24 real PubMed metadata records; shared indexing terms, documented queries and tested retrieval logic. AI-assisted educational tool. |
 
 [Learning lab methods and reproducible calculation tests](evidence-labs/).
 
