@@ -19,9 +19,10 @@ This portfolio is an evolving index of technical work and independent learning. 
 | [Clinical Trial Representation Dashboard](trial-representation/) | Actual registry enrolment, eligibility and results availability across 14 completed studies; demographic counts not verified. AI-assisted educational tool. |
 | [AI Hallucination Benchmark](hallucination-benchmark/) | Source-grounded evaluation of structured LLM responses; 16 questions, 6 documents, citation and abstention scoring. AI-assisted educational tool; no actual model rankings. |
 | [Accessible Digital Systems Auditor](accessibility-auditor/) | Static HTML accessibility indicators and opaque-colour contrast calculation; 28 assertions passed. AI-assisted educational tool; no conformance claim. |
-
 | [Complex Systems Simulator](complex-systems/) | Network threshold cascades; 31 core assertions passed. AI-assisted educational prototype. |
 | [Probability Calibration Lab](calibration-lab/) | Synthetic probability reliability; 19 core assertions passed. AI-assisted educational prototype. |
+| [Multiple Testing Lab](multiple-testing-lab/) | Raw, Bonferroni and Benjamini–Hochberg decisions on illustrative p-values; seven core checks. AI-assisted educational prototype. |
+| [DNA Sequence Alignment Lab](sequence-alignment-lab/) | Global DNA alignment with deterministic traceback; eight core checks. AI-assisted educational prototype. |
 
 [Learning lab methods and reproducible calculation tests](evidence-labs/).
 
