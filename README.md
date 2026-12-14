@@ -18,6 +18,7 @@ This portfolio is an evolving index of technical work and independent learning. 
 | [Research Evidence Explorer](research-evidence-explorer/) | Search and comparison of 24 real PubMed metadata records; shared indexing terms, documented queries and tested retrieval logic. AI-assisted educational tool. |
 | [Clinical Trial Representation Dashboard](trial-representation/) | Actual registry enrolment, eligibility and results availability across 14 completed studies; demographic counts not verified. AI-assisted educational tool. |
 | [AI Hallucination Benchmark](hallucination-benchmark/) | Source-grounded evaluation of structured LLM responses; 16 questions, 6 documents, citation and abstention scoring. AI-assisted educational tool; no actual model rankings. |
+| [Accessible Digital Systems Auditor](accessibility-auditor/) | Static HTML accessibility indicators and opaque-colour contrast calculation; 28 assertions passed. AI-assisted educational tool; no conformance claim. |
 
 [Learning lab methods and reproducible calculation tests](evidence-labs/).
 
