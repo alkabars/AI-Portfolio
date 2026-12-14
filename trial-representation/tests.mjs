@@ -1,0 +1,7 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const html=readFileSync(new URL('../docs/trial-representation/index.html',import.meta.url),'utf8');
+const data=JSON.parse(html.split('id="data">')[1].split('</script>')[0]);
+const code=html.split('<script>')[1].split('\nconst data=')[0];
+const {filter,summarize}=new Function(code+';return {filter,summarize}')();
+const rows=data.studies,opts={q:'',topic:'',sex:''},s=summarize(rows);assert.equal(rows.length,14);assert.equal(new Set(rows.map(x=>x.id)).size,14);assert.equal(s.actual,2795);assert.equal(s.actualRecords,14);assert.equal(s.posted,3);assert.equal(s.baseline,3);assert.equal(s.sex.ALL,13);assert.equal(s.sex.FEMALE,1);assert.equal(s.sexKnown,0);assert.equal(s.sexOutcomeKnown,0);assert.equal(filter(rows,{...opts,sex:'FEMALE'}).length,1);assert.equal(filter(rows,{...opts,q:'NCT00191945'}).length,1);assert.equal(filter(rows,{...opts,topic:'Migraine'}).length,5);assert.equal(filter(rows,{...opts,q:'no matches xyz'}).length,0);assert.equal(summarize([]).actual,0);assert.equal(summarize([{sex:null,enrollment:100,enrollmentType:'ESTIMATED',posted:null,baseline:null,demographicCounts:null,sexOutcomeReporting:null}]).actual,0);assert.ok(rows.every(r=>/^NCT\d{8}$/.test(r.id)&&r.url==='https://clinicaltrials.gov/study/'+r.id));console.log('17 assertions passed: registry integrity, counts, filtering, and unknown/estimated handling.');
