@@ -23,9 +23,7 @@ This portfolio is an evolving index of technical work and independent learning. 
 | [Probability Calibration Lab](calibration-lab/) | Synthetic probability reliability; 19 core assertions passed. AI-assisted educational prototype. |
 | [Multiple Testing Lab](multiple-testing-lab/) | Raw, Bonferroni and Benjamini–Hochberg decisions on illustrative p-values; seven core checks. AI-assisted educational prototype. |
 | [DNA Sequence Alignment Lab](sequence-alignment-lab/) | Global DNA alignment with deterministic traceback; eight core checks. AI-assisted educational prototype. |
-
 | [Data Leakage & Scientific Validation Lab](data-leakage-lab/) | Synthetic repeated-participant holdout comparison; AI-assisted prototype, tests supplied and independent review pending. |
-
 | [Pathway Enrichment Lab](pathway-enrichment-lab/) | Synthetic hypergeometric over-representation and background sensitivity; six calculation assertions passed. AI-assisted educational prototype. |
 | [Phenotype Evidence Lab](phenotype-evidence-lab/) | Fictional phenotype matching and missing-documentation ranking sensitivity; six calculation assertions passed. AI-assisted educational prototype. |
 
@@ -42,9 +40,15 @@ This portfolio is an evolving index of technical work and independent learning. 
 
 New investigations will be added when they have a defined question, documented data provenance, reproducible methods, results and limitations. Individual contributions and material AI assistance will be disclosed. Educational demonstrations are not clinical tools.
 
+## Academic portfolio and release status
+
+[Evidence and release register](ACADEMIC_OUTPUTS.md): application packages, archival drafts, consistent scientific descriptions and verification requirements. Prepared releases are not automatically public deployments or publications.
+
 ## Profiles
 
+- [Academic website](https://alkabars.github.io/AI-Portfolio/) (source available; public deployment not verified)
 - [GitHub](https://github.com/alkabars)
+- [LinkedIn](https://www.linkedin.com/in/sarah-alkabar-27bb061a3/)
 - [ORCID: 0009-0005-4883-1609](https://orcid.org/0009-0005-4883-1609)
 - [Hugging Face](https://huggingface.co/alkabars)
 - [HBB Variant Explorer](https://huggingface.co/spaces/alkabars/HBB-Variant-Explorer) (user-deployed educational demonstration; live verification pending)
