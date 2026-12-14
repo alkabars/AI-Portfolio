@@ -1,6 +1,6 @@
 # AI Bias & Fairness Auditor
 
-Self-contained browser learning application comparing binary classification metrics across two fictional groups. Created with ChatGPT; independent review, reproduction and interpretation by the portfolio owner are pending.
+Self-contained browser learning application comparing binary classification metrics across two fictional groups. 
 
 ## Run
 Open [index.html](../docs/fairness-auditor/index.html) locally or serve the docs directory. No third-party scripts, datasets, API keys or network requests are required for calculation. Export downloads only the synthetic inputs and calculated metrics.
