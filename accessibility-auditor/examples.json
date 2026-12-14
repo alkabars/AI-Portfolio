@@ -1,0 +1,4 @@
+{
+  "bad": "<div><h1>Patient portal</h1><h3>Appointments</h3><img src=\"photo.png\"><input id=\"email\" placeholder=\"Email\"><button></button><a href=\"/details\">Click here</a><iframe src=\"about:blank\"></iframe><input id=\"email\" aria-labelledby=\"missing\"><table><tr><td>Day</td><td>Monday</td></tr></table><button tabindex=\"3\">Next</button></div>",
+  "good": "<main><h1>Patient portal</h1><h2>Appointments</h2><img src=\"calendar.png\" alt=\"Calendar showing Monday appointments\"><label for=\"email\">Email address</label><input id=\"email\" type=\"email\"><button>Book appointment</button><a href=\"/details\">Appointment details</a><table><caption>Appointment times</caption><tr><th scope=\"col\">Day</th><th scope=\"col\">Time</th></tr><tr><td>Monday</td><td>10:00</td></tr></table></main>"
+}
