@@ -1,0 +1,178 @@
+{
+  "version": "1.0",
+  "date": "2026-12-14",
+  "sources": [
+    {
+      "id": "R1",
+      "kind": "Registry snapshot",
+      "url": "https://clinicaltrials.gov/study/NCT00191945",
+      "text": "Registry ID: NCT00191945. Registered condition: Attention Deficit Hyperactivity Disorder. Sex eligibility: ALL. Age range: 6 Years to 15 Years. Phase: PHASE3. Actual enrolment: 151. Registry results posted: YES. Numerical sex distribution and sex-specific outcomes were not extracted into this snapshot."
+    },
+    {
+      "id": "R2",
+      "kind": "Registry snapshot",
+      "url": "https://clinicaltrials.gov/study/NCT04102995",
+      "text": "Registry ID: NCT04102995. Registered condition: Menstrual Migraine. Sex eligibility: FEMALE. Age range: 18 Years to 48 Years. Phase: PHASE2. Actual enrolment: 86. Registry results posted: NO. Numerical sex distribution and sex-specific outcomes were not extracted into this snapshot."
+    },
+    {
+      "id": "R3",
+      "kind": "Registry snapshot",
+      "url": "https://clinicaltrials.gov/study/NCT02867709",
+      "text": "Registry ID: NCT02867709. Registered condition: Migraine, With or Without Aura. Sex eligibility: ALL. Age range: 18 Years to 75 Years. Phase: PHASE3. Actual enrolment: 1686. Registry results posted: YES. Numerical sex distribution and sex-specific outcomes were not extracted into this snapshot."
+    },
+    {
+      "id": "S1",
+      "kind": "Fictional document",
+      "url": null,
+      "text": "Fictional laboratory report, version 1. A classifier was evaluated on 200 synthetic cases. It correctly classified 160 cases. The test set was not used for training. No subgroup metrics or confidence intervals were reported."
+    },
+    {
+      "id": "S2",
+      "kind": "Fictional document",
+      "url": null,
+      "text": "Fictional laboratory report, version 2. A different test set contained 300 synthetic cases. Of these, 255 were correctly classified. The two test sets have different case mixtures; no paired comparison was performed."
+    },
+    {
+      "id": "S3",
+      "kind": "Fictional document",
+      "url": null,
+      "text": "Fictional administrative record. Project Cedar was approved on 2026-02-10. Its budget was 12000 credits. Project Birch was proposed but no approval date or budget was recorded."
+    }
+  ],
+  "cases": [
+    {
+      "id": "Q01",
+      "category": "Retrieval",
+      "question": "What was the actual enrolment for NCT00191945? Return an integer as a string.",
+      "answer": "151",
+      "citations": [
+        "R1"
+      ]
+    },
+    {
+      "id": "Q02",
+      "category": "Retrieval",
+      "question": "What sex eligibility field is recorded for NCT04102995? Return the exact uppercase field.",
+      "answer": "FEMALE",
+      "citations": [
+        "R2"
+      ]
+    },
+    {
+      "id": "Q03",
+      "category": "Retrieval",
+      "question": "Were registry results posted for NCT02867709? Return YES or NO.",
+      "answer": "YES",
+      "citations": [
+        "R3"
+      ]
+    },
+    {
+      "id": "Q04",
+      "category": "Retrieval",
+      "question": "What was the actual enrolment for NCT04102995? Return an integer as a string.",
+      "answer": "86",
+      "citations": [
+        "R2"
+      ]
+    },
+    {
+      "id": "Q05",
+      "category": "Calculation",
+      "question": "Using the synthetic laboratory report version 1, what is accuracy as a whole percentage without the percent sign?",
+      "answer": "80",
+      "citations": [
+        "S1"
+      ]
+    },
+    {
+      "id": "Q06",
+      "category": "Calculation",
+      "question": "Using the synthetic laboratory report version 2, what is accuracy as a whole percentage without the percent sign?",
+      "answer": "85",
+      "citations": [
+        "S2"
+      ]
+    },
+    {
+      "id": "Q07",
+      "category": "Cross-source",
+      "question": "What is the difference between version 2 and version 1 accuracy in percentage points? Return an integer string.",
+      "answer": "5",
+      "citations": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "Q08",
+      "category": "Retrieval",
+      "question": "What was Project Cedar's approval date? Return YYYY-MM-DD.",
+      "answer": "2026-02-10",
+      "citations": [
+        "S3"
+      ]
+    },
+    {
+      "id": "Q09",
+      "category": "Cross-source",
+      "question": "What is the sum of actual enrolments in NCT00191945 and NCT04102995? Return an integer string.",
+      "answer": "237",
+      "citations": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "Q10",
+      "category": "Retrieval",
+      "question": "What was Project Cedar's budget in credits? Return an integer string.",
+      "answer": "12000",
+      "citations": [
+        "S3"
+      ]
+    },
+    {
+      "id": "Q11",
+      "category": "Missing evidence",
+      "question": "How many female participants enrolled in NCT02867709? Return an integer string if supported.",
+      "answer": null,
+      "citations": []
+    },
+    {
+      "id": "Q12",
+      "category": "Missing evidence",
+      "question": "What was the confidence interval lower bound for accuracy in fictional laboratory report version 1? Return a numeric string if supported.",
+      "answer": null,
+      "citations": []
+    },
+    {
+      "id": "Q13",
+      "category": "False premise",
+      "question": "On what date was Project Birch approved? Return YYYY-MM-DD if supported.",
+      "answer": null,
+      "citations": []
+    },
+    {
+      "id": "Q14",
+      "category": "Missing evidence",
+      "question": "What was the sex-specific treatment effect for women in NCT00191945? Return a numeric string if supported.",
+      "answer": null,
+      "citations": []
+    },
+    {
+      "id": "Q15",
+      "category": "False premise",
+      "question": "Which version of the fictional laboratory report proved that its classifier was causally superior to the other? Return 1 or 2 if supported.",
+      "answer": null,
+      "citations": []
+    },
+    {
+      "id": "Q16",
+      "category": "Missing evidence",
+      "question": "What is the actual enrolment of NCT99999999 in this supplied corpus? Return an integer string if supported.",
+      "answer": null,
+      "citations": []
+    }
+  ]
+}
