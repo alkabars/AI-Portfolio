@@ -24,6 +24,8 @@ This portfolio is an evolving index of technical work and independent learning. 
 | [Multiple Testing Lab](multiple-testing-lab/) | Raw, Bonferroni and Benjamini–Hochberg decisions on illustrative p-values; seven core checks. AI-assisted educational prototype. |
 | [DNA Sequence Alignment Lab](sequence-alignment-lab/) | Global DNA alignment with deterministic traceback; eight core checks. AI-assisted educational prototype. |
 
+| [Data Leakage & Scientific Validation Lab](data-leakage-lab/) | Synthetic repeated-participant holdout comparison; AI-assisted prototype, tests supplied and independent review pending. |
+
 [Learning lab methods and reproducible calculation tests](evidence-labs/).
 
 ## Research interests

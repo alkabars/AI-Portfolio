@@ -1,0 +1,3 @@
+import {simulate} from './core.mjs';
+import assert from 'node:assert/strict';
+const r=simulate();assert.equal(r.group.overlap,0);assert.ok(r.row.overlap>0);assert.equal(r.row.train+r.row.test,500);assert.equal(r.group.train+r.group.test,500);assert.deepEqual(r,simulate());assert.throws(()=>simulate(0));assert.ok(r.row.accuracy>=0&&r.row.accuracy<=1);console.log('7 assertions passed');console.log(JSON.stringify(r,null,2));
