@@ -17,6 +17,7 @@ This portfolio is an evolving index of technical work and independent learning. 
 | [AI Bias & Fairness Auditor](fairness-auditor/) | Interactive synthetic group-level classification evaluation, parity and error-rate gaps; 81 matrix combinations tested. AI-assisted educational tool. |
 | [Research Evidence Explorer](research-evidence-explorer/) | Search and comparison of 24 real PubMed metadata records; shared indexing terms, documented queries and tested retrieval logic. AI-assisted educational tool. |
 | [Clinical Trial Representation Dashboard](trial-representation/) | Actual registry enrolment, eligibility and results availability across 14 completed studies; demographic counts not verified. AI-assisted educational tool. |
+| [AI Hallucination Benchmark](hallucination-benchmark/) | Source-grounded evaluation of structured LLM responses; 16 questions, 6 documents, citation and abstention scoring. AI-assisted educational tool; no actual model rankings. |
 
 [Learning lab methods and reproducible calculation tests](evidence-labs/).
 
